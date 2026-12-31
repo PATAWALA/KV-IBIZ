@@ -9,8 +9,6 @@
   --font-sans: var(--font-plex), system-ui, sans-serif;
   --font-display: var(--font-shoulders), Impact, sans-serif;
   --font-mono: var(--font-plex-mono), ui-monospace, monospace;
-  --animate-ticker: ticker 30s linear infinite;
-  @keyframes ticker { to { transform: translateX(-50%); } }
 }
 
 @layer base {
@@ -21,11 +19,6 @@
     html { scroll-behavior: auto; }
     * { animation: none !important; }
   }
-}
-
-/* Tôle ondulée d'un conteneur */
-@utility corrugated {
-  background-image: repeating-linear-gradient(90deg, transparent 0 26px, rgb(0 0 0 / .09) 26px 34px, rgb(255 255 255 / .08) 34px 40px);
 }
 
 /* Tampon à l'encre */
