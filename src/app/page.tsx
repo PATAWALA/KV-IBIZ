@@ -1,5 +1,5 @@
 import Image from "next/image";
-import controle from "@/assets/controle.jpg";
+import agent from "@/assets/agent.jpg";
 import logo from "@/assets/logo.png";
 import { Assistant } from "@/components/assistant";
 import { InfoPanel } from "@/components/info-panel";
@@ -9,7 +9,7 @@ export default function Home() {
   return (
     <div className="grid min-h-dvh lg:grid-cols-[minmax(0,5fr)_minmax(0,7fr)]">
       <aside className="sticky top-0 hidden h-dvh lg:block">
-        <Image src={controle} alt="Vérification d'une marchandise, fiche en main" fill preload sizes="42vw" className="object-cover" />
+        <Image src={agent} alt="L’agent de KV-IBIZ explique son accompagnement" fill preload sizes="42vw" className="object-cover" />
         <div className="absolute inset-0 bg-linear-to-t from-jade via-jade/30 to-transparent" />
         <p className="absolute inset-x-10 bottom-10 text-4xl leading-tight font-extrabold tracking-tight">
           Nous achetons et vérifions<br />vos produits en Chine, pour vous.
