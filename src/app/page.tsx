@@ -12,7 +12,7 @@ export default function Home() {
         <Image src={controle} alt="Vérification d'une marchandise, fiche en main" fill preload sizes="42vw" className="object-cover" />
         <div className="absolute inset-0 bg-linear-to-t from-jade via-jade/30 to-transparent" />
         <p className="absolute inset-x-10 bottom-10 text-4xl leading-tight font-extrabold tracking-tight">
-          Vos yeux et votre voix<br />à Yiwu, en Chine.
+          Nous achetons et vérifions<br />vos produits en Chine, pour vous.
         </p>
       </aside>
 
