@@ -18,7 +18,7 @@ export function StickyCta() {
   return (
     <a
       href="#reserver"
-      className="fixed inset-x-3.5 bottom-3.5 z-30 rounded-full bg-brand p-4 text-center font-semibold text-white shadow-xl sm:hidden"
+      className="fixed inset-x-0 bottom-0 z-30 border-t-2 border-ink bg-signal p-4 text-center font-mono text-sm font-semibold uppercase sm:hidden"
     >
       Réserver mon accompagnement
     </a>

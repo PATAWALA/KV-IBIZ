@@ -53,11 +53,12 @@ export const pains = [
   ["« Comment négocier sans parler chinois ? »", "Sans interprète, on comprend à moitié les prix, les quantités et les délais."],
 ];
 
-export const steps = [
-  ["Vous nous écrivez", "Produit, quantité, budget et pays de destination."],
-  ["Nous cherchons", "Nous identifions les fournisseurs et vous présentons les options."],
-  ["Nous achetons et vérifions", "Après votre accord, nous passons la commande et contrôlons les produits."],
-  ["Nous expédions", "Votre marchandise part avec un transitaire partenaire."],
+export const stops = [
+  { place: "Chez vous", title: "Vous décrivez", text: "Produit, quantité, budget et pays de destination." },
+  { place: "Yiwu", title: "Nous cherchons", text: "Nous identifions les fournisseurs et vous présentons les options." },
+  { place: "Usine", title: "Nous achetons", text: "Après votre accord, nous passons la commande." },
+  { place: "Inspection", title: "Nous vérifions", text: "Les produits sont contrôlés avant leur départ." },
+  { place: "Transitaire", title: "Nous expédions", text: "Votre marchandise part avec un transitaire partenaire." },
 ];
 
 export const plans: { tag: string; title: string; text: string; place: Place }[] = [

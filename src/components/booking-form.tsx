@@ -6,8 +6,8 @@ import { PREFILL_EVENT, type Prefill } from "./reserve-link";
 import { button } from "./ui";
 
 const field =
-  "w-full rounded-[10px] border border-[#cfc8bc] bg-white p-3 text-base font-normal text-ink focus:border-transparent focus:outline-2 focus:outline-brand";
-const label = "flex min-w-0 flex-col gap-1.5 text-sm font-semibold";
+  "w-full border-0 border-b-2 border-ink/30 bg-transparent py-2 font-sans text-base font-normal normal-case tracking-normal text-ink focus:border-cobalt focus:outline-none focus:bg-cobalt/5";
+const label = "flex min-w-0 flex-col gap-1 font-mono text-[11px] font-semibold uppercase tracking-wider";
 
 export function BookingForm() {
   const [service, setService] = useState<string>(serviceNames[0]);
@@ -42,7 +42,7 @@ export function BookingForm() {
   }
 
   return (
-    <form onSubmit={submit} className="grid gap-4 rounded-2xl bg-white p-5 text-ink sm:grid-cols-2 sm:p-7">
+    <form onSubmit={submit} className="grid gap-x-6 gap-y-5 p-5 text-ink sm:grid-cols-2 sm:p-8">
       <label className={label}>
         Votre nom
         <input name="nom" required autoComplete="name" className={field} />
@@ -74,7 +74,7 @@ export function BookingForm() {
         <textarea name="besoin" rows={3} required placeholder="Ex. : 500 sacs à dos avec mon logo" className={field} />
       </label>
       <button type="submit" className={`${button} sm:col-span-2`}>Envoyer sur WhatsApp</button>
-      <p role="status" className="text-sm text-muted sm:col-span-2">
+      <p role="status" className="text-sm text-ink/70 sm:col-span-2">
         {url ? (
           <>WhatsApp ne s&apos;est pas ouvert ? <a href={url} target="_blank" rel="noopener" className="underline">Cliquez ici</a>.</>
         ) : (
