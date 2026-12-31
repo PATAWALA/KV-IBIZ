@@ -39,3 +39,5 @@ export const faq = [
   ["Dans quelles langues échange-t-on ?", "Français, anglais ou arabe."],
   ["Comment payer ?", "En ligne pour l'abonnement, ou sur demande par virement, Western Union, MoneyGram, Alipay ou WeChat Pay."],
 ];
+
+export const places = ["Dans mon pays", "En Chine, ou j'y viens bientôt"];

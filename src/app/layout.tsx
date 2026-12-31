@@ -1,10 +1,8 @@
 import type { Metadata } from "next";
-import { Big_Shoulders, IBM_Plex_Mono, IBM_Plex_Sans } from "next/font/google";
+import { Onest } from "next/font/google";
 import "./globals.css";
 
-const shoulders = Big_Shoulders({ subsets: ["latin"], variable: "--font-shoulders" });
-const plex = IBM_Plex_Sans({ subsets: ["latin"], weight: ["400", "500", "600"], variable: "--font-plex" });
-const plexMono = IBM_Plex_Mono({ subsets: ["latin"], weight: ["400", "600"], variable: "--font-plex-mono" });
+const onest = Onest({ subsets: ["latin"], variable: "--font-onest" });
 
 export const metadata: Metadata = {
   title: "KV-IBIZ · Votre agent de sourcing francophone en Chine (Yiwu)",
@@ -15,8 +13,8 @@ export const metadata: Metadata = {
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
-    <html lang="fr" className={`${shoulders.variable} ${plex.variable} ${plexMono.variable}`} data-scroll-behavior="smooth">
-      <body className="bg-paper font-sans text-[17px] leading-relaxed text-ink antialiased">{children}</body>
+    <html lang="fr" className={onest.variable}>
+      <body className="bg-jade font-sans text-cream antialiased">{children}</body>
     </html>
   );
 }
