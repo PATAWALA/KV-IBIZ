@@ -1,5 +1,5 @@
 import Image from "next/image";
-import agent from "@/assets/agent.jpg";
+import agent from "@/assets/agent.png";
 import logo from "@/assets/logo.png";
 import { Assistant } from "@/components/assistant";
 import { InfoPanel } from "@/components/info-panel";
